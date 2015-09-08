@@ -32,7 +32,7 @@ font-style: italic;
 <embed id="SnakeApplet"
 	type="application/x-java-applet;version=1.6"
 	width="150" height="60" 
-	archive="snake.jar"
+	archive="https://github.com/panyam/bfpsnake/raw/master/snake.jar"
 	code="com.sri.games.snake.SnakeApplet.class"
 	pluginspage="http://java.com/download/" />
 </body>
