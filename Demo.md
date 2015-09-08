@@ -35,3 +35,5 @@ font-style: italic;
 	archive="snake.jar"
 	code="SnakeApplet.class"
 	pluginspage="http://java.com/download/" />
+</body>
+</html>
